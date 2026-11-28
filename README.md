@@ -1,4 +1,3 @@
-
 # Hey, I'm Khalid or Flint
 
 I'm a backend developer who enjoys coding and building things.
@@ -7,5 +6,4 @@ I'm a backend developer who enjoys coding and building things.
 - Interested in backend development and reverse engineering
 - Always learning something new
 
-** X : https://x.com/ixflint **
-**Links:** [Website](https://fl1n7.xyz) · [Discord](https://discord.gg/UbFugvFcGH)
+**Links:** [Website](https://fl1n7.xyz) · [X](https://x.com/ixflint) · [Discord](https://discord.gg/UbFugvFcGH)
