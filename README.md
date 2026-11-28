@@ -7,4 +7,4 @@ I'm a backend developer who enjoys coding and building things.
 - Interested in backend development and reverse engineering
 - Always learning something new
 
-**Links:** [Website](https://fl1n7.xyz) · [Discord](https://discord.gg/bpaTd9XWZK)
+**Links:** [Website](https://fl1n7.xyz) · [Discord](https://discord.gg/UbFugvFcGH)
